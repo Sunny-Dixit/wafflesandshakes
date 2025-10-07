@@ -237,16 +237,16 @@ const AlbashaHomepage = () => {
                 {isMenuOpen && (
                     <div className="lg:hidden py-4 px-6 bg-white border-t border-gray-200">
                         <div className="flex flex-col space-y-4">
-                            {["Home", "Menu", "About", "Gallery", "Contact"].map((item) => (
-                                <a
-                                    key={item}
-                                    href={`#${item.toLowerCase()}`}
-                                    className="text-[#1C5B42] font-medium text-sm py-2 hover:text-[#4C8A69] transition-colors"
-                                    onClick={() => setIsMenuOpen(false)}
-                                >
-                                    {item}
-                                </a>
-                            ))}
+                          {["Home", "Menu", "About", "Gallery", "Contact"].map((item) => (
+    <Link
+        key={item}
+        to={item.toLowerCase() === "menu" ? "/menu" : `#${item.toLowerCase()}`}
+        className="text-[#1C5B42] font-medium text-sm py-2 hover:text-[#4C8A69] transition-colors"
+        onClick={() => setIsMenuOpen(false)}
+    >
+        {item}
+    </Link>
+))}
                             <div className="flex justify-center space-x-6 mt-2">
                                 <a
                                     href="https://www.instagram.com/wafflesandshakes.swe"
