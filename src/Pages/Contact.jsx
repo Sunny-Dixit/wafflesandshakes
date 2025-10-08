@@ -116,7 +116,7 @@ const ContactPage = () => {
         {isMenuOpen && (
           <div className="lg:hidden py-4 px-6 bg-white border-t border-gray-200">
             <div className="flex flex-col space-y-4">
-              {["Hem", "Meny", "Om oss", "Kontakt"].map((item) => {
+              {["Hem", "Meny", "Kontakt"].map((item) => {
                 let path = "#"; // default path
                 if (item === "Hem") path = "/";
                 else if (item === "Meny") path = "/menu";
