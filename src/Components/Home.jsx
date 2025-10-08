@@ -109,7 +109,6 @@ const AlbashaHomepage = () => {
   const navItems = [
     { name: "Hem", type: "route", path: "/" },
     { name: "Meny", type: "route", path: "/menu" },
-    { name: "Om oss", type: "route", path: "/about" },
     { name: "Kontakt", type: "route", path: "/contact" },
   ];
 
@@ -151,7 +150,6 @@ const AlbashaHomepage = () => {
                         {[
                             { name: "Hem", path: "/" },
                             { name: "Meny", path: "/menu" },
-                            { name: "Om oss", path: "/about" },
                             { name: "Kontakt", path: "/contact" },
                         ].map((item) => (
                             <Link
@@ -220,7 +218,6 @@ const AlbashaHomepage = () => {
 
                                 if (item === "Hem") path = "/";
                                 else if (item === "Meny") path = "/menu";
-                                else if (item === "Om oss") path = "/about";
                                 else if (item === "Kontakt") path = "/contact";
 
                                 return (
