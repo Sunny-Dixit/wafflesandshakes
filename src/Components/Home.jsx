@@ -11,6 +11,8 @@ import PancakeImg from "../assets/FeaturedProduct/pancake.jpg";
 import fruitSalad from "../assets/Gallery/fruitsalad.jpg";
 import avocadoMilkshake from "../assets/Gallery/avocadomilkshake.jpg";
 import strawberryShake from "../assets/Gallery/strawberryshake.jpg";
+import heroImage from "../assets/Logo/waffle-hero.jpg";
+
 
 const AlbashaHomepage = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -473,11 +475,11 @@ const AlbashaHomepage = () => {
                     <div className="flex flex-col lg:flex-row items-center gap-8">
                         <div className="lg:w-1/2">
                             <div className="relative">
-                                <img
-                                    src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
-                                    alt="Albasha Interior"
-                                    className="rounded-2xl shadow-lg w-full"
-                                />
+                               <img
+  src={heroImage}
+  alt="Albasha Interior"
+  className="rounded-2xl shadow-lg w-full"
+/>
                                 <div className="absolute -bottom-3 -right-3 w-16 h-16 bg-[#1C5B42] to-orange-500 rounded-xl shadow-lg flex items-center justify-center transform rotate-12">
                                     <span className="text-white text-xl">⭐</span>
                                 </div>
