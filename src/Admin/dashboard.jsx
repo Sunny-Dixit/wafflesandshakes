@@ -59,28 +59,42 @@ const Dashboard = () => {
   };
 
   // Menu Item Handlers
-  const handleMenuSubmit = async (e) => {
-    e.preventDefault();
-    const payload = {
-      name: menuName,
-      price: menuPrice,
-      description: menuDesc,
-      ingredients: menuIngredients,
-      categoryId: menuCategoryId,
-    };
+const handleMenuSubmit = async (e) => {
+  e.preventDefault();
+
+  const payload = {
+    name: menuName,
+    price: Number(menuPrice),
+    description: menuDesc,
+    ingredients: menuIngredients,
+    categoryId: Number(menuCategoryId), // ensure it’s a number
+  };
+
+  // ✅ Log payload to check before sending
+  console.log("🚀 Payload being sent to backend:", payload);
+
+  try {
     if (editingMenu) {
       await api.put(`/menu/admin/${editingMenu.id}`, payload);
       setEditingMenu(null);
     } else {
       await api.post("/menu/admin", payload);
     }
+
+    // Clear fields
     setMenuName("");
     setMenuPrice("");
     setMenuDesc("");
     setMenuIngredients("");
     setMenuCategoryId("");
+
+    // Refresh data
     fetchMenuItems();
-  };
+  } catch (error) {
+    console.error("❌ Error submitting menu item:", error);
+  }
+};
+
 
   const handleMenuDelete = async (id) => {
     await api.delete(`/menu/admin/${id}`);

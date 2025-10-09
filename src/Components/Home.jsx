@@ -12,6 +12,13 @@ import fruitSalad from "../assets/Gallery/fruitsalad.jpg";
 import avocadoMilkshake from "../assets/Gallery/avocadomilkshake.jpg";
 import strawberryShake from "../assets/Gallery/strawberryshake.jpg";
 import heroImage from "../assets/Logo/waffle-hero.jpg";
+import PistachioWaffle from "../assets/Waffle/pistacio-waffle.jpg";
+import BrownieWaffle from "../assets/Waffle/brownie-waffle.jpg";
+import StrawBerryWaffle from "../assets/Waffle/strawberry-waffle.jpg";
+import Mojito from "../assets/Gallery/mojito.jpg";
+
+
+
 
 
 const AlbashaHomepage = () => {
@@ -27,7 +34,7 @@ const AlbashaHomepage = () => {
             title: "Premium Milkshakes",
             subtitle: "Krämiga & Läckra",
             description: "Hantverksmässigt tillverkade med de finaste ingredienserna",
-            image: ShakesImg,
+            image: Mojito ,
             bgColor: "from-purple-900/90 to-pink-800/90"
         },
         {
@@ -44,9 +51,9 @@ const AlbashaHomepage = () => {
     const featuredProducts = [
         {
             id: 1,
-            name: "Royal Pistage",
-            description: "nutella, pistagesås, pistagekross, grädde, säsongens frukter",
-            price: "139 SEK",
+            name: "Belgian Pistachio",
+            description: "nutella, pistagesås, pistagekross, grädde, säsongfrukter",
+            price: "139 Kr",
             image: RoyalWaffleImg,
             category: "våffla"
         },
@@ -54,15 +61,15 @@ const AlbashaHomepage = () => {
             id: 2,
             name: "Nutella",
             description: "Vaniljglass, Nutella, Grädde, Chokladkrokant, Ballerinakex, florsocker",
-            price: "89 SEK",
+            price: "89 Kr",
             image: NutellaWaffleImg,
             category: "våffla"
         },
         {
             id: 3,
             name: "Mini Sweet Bites 9 st 139 kr",
-            description: "Nio luftiga minipannkakor drypade med söta topping",
-            price: "159 SEK",
+            description: "nutella, vit choklad, grädde, säsongsfrukter",
+            price: "139 Kr",
             image: PancakeImg,
             category: "combo"
         }
@@ -71,24 +78,24 @@ const AlbashaHomepage = () => {
     const waffles = [
         {
             id: 1,
-            name: "Royal Pistage",
-            description: "nutella, pistagesås, pistagekross",
-            price: "139 SEK",
-            image: RoyalWaffleImg,
+            name: "FRASVÅFFLA(CRISPY) :Choklad Brownie",
+            description: "Brownieglass, Grädde, Chokladkrokant, Chokladsås, florsocker",
+            price: "89 kr",
+            image: BrownieWaffle,
         },
         {
             id: 2,
             name: "Nutella",
-            description: "Vaniljglass, Nutella, Grädde, Chokladkrokant",
-            price: "89 SEK",
+            description: "Vaniliglass, Nutella, Grädde, Chokladkrokant, Ballerinakex, florsocker",
+            price: "89 Kr",
             image: NutellaWaffleImg,
         },
         {
             id: 3,
-            name: "Mini Sweet Bites 9 st 139 kr",
-            description: "Nio luftiga minipannkakor drypade med söta topping",
-            price: "159 SEK",
-            image: PancakeImg,
+            name: "FRASVÅFFLA(CRISPY) :Jordgubbar",
+            description: "Jordgubbsglass, Jordgubbar, grädde, Jordgubbsås, Jordgubbspärlor, florsocker",
+            price: "89 Kr",
+            image: StrawBerryWaffle,
         }
     ];
 
@@ -96,7 +103,7 @@ const AlbashaHomepage = () => {
     const galleryImages = [
         fruitSalad,
         avocadoMilkshake,
-        strawberryShake,
+       Mojito ,
         NutellaWaffleImg
     ];
 
